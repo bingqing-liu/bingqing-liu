@@ -1,6 +1,8 @@
 # Bingqing Liu
 
-<a href="https://hypercoast.org/"><img src="https://raw.githubusercontent.com/bingqing-liu/Coastal-Water-Quality/main/assets/hypercoast-project-logo.png" alt="HyperCoast logo" width="150"></a>
+<p align="center">
+  <a href="https://hypercoast.org/"><img src="https://raw.githubusercontent.com/bingqing-liu/Coastal-Water-Quality/main/assets/hypercoast-project-logo.png" alt="HyperCoast logo" width="150"></a>
+</p>
 
 I’m a satellite oceanographer at Florida State University, integrating satellite remote sensing, marine optics, and AI to study phytoplankton and seagrass ecology. I serve on the NASA PACE and EMIT Science Teams, with a focus on advancing hyperspectral remote sensing applications in aquatic ecosystems.
 

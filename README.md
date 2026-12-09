@@ -2,7 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/123585527?v=4" alt="Bingqing Liu" width="150">
 
-I study aquatic ecosystems and coastal water quality using satellite remote sensing, aquatic optics, and field observations. My work focuses on hyperspectral data and methods for monitoring coastal and estuarine waters.
+I’m a satellite oceanographer at Florida State University, integrating satellite remote sensing, marine optics, and AI to study phytoplankton and seagrass ecology. I serve on the NASA PACE and EMIT Science Teams, with a focus on advancing hyperspectral remote sensing applications in aquatic ecosystems.
 
 [HyperCoast Lab](https://bingqingliu.com/) · Florida State University
 

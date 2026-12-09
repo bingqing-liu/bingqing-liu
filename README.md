@@ -13,4 +13,5 @@ I’m a satellite oceanographer at Florida State University, integrating satelli
 
 ## Teaching
 
+- [OCB 5565 · Marine Primary Production](https://bingqing-liu.github.io/OCB5565-Marine-Primary-Production/)
 - [ENVS 473 · Introduction to Remote Sensing](https://github.com/bingqing-liu/ENVS473-Remote-Sensing)

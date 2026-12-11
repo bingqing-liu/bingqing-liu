@@ -2,7 +2,10 @@
 
 <p align="center">
   <a href="https://hypercoast.org/"><img src="https://raw.githubusercontent.com/bingqing-liu/Coastal-Water-Quality/main/assets/hypercoast-project-logo.png" alt="HyperCoast logo" width="150"></a>
+  &nbsp;&nbsp;<a href="https://ian.umces.edu/media-library/mixed-phytoplankton-community-coloured/"><img src="assets/mixed-phytoplankton-community-coloured.svg" alt="Illustration of a mixed phytoplankton community" width="240"></a>
 </p>
+
+<p align="center"><sub>Phytoplankton illustration: <a href="https://ian.umces.edu/media-library/mixed-phytoplankton-community-coloured/">Tracey Saxby, Integration and Application Network</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub></p>
 
 I’m a satellite oceanographer at Florida State University. I study marine optics and ocean color remote sensing, and use AI to investigate phytoplankton and seagrass ecology. I serve on the NASA PACE and EMIT Science Teams, with a focus on advancing hyperspectral remote sensing applications in aquatic ecosystems.
 

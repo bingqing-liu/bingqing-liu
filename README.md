@@ -4,7 +4,7 @@
   <a href="https://hypercoast.org/"><img src="https://raw.githubusercontent.com/bingqing-liu/Coastal-Water-Quality/main/assets/hypercoast-project-logo.png" alt="HyperCoast logo" width="150"></a>
 </p>
 
-I’m a satellite oceanographer at Florida State University, integrating satellite remote sensing, marine optics, and AI to study phytoplankton and seagrass ecology. I serve on the NASA PACE and EMIT Science Teams, with a focus on advancing hyperspectral remote sensing applications in aquatic ecosystems.
+I’m a satellite oceanographer at Florida State University. I study marine optics and ocean color remote sensing, and use AI to investigate phytoplankton and seagrass ecology. I serve on the NASA PACE and EMIT Science Teams, with a focus on advancing hyperspectral remote sensing applications in aquatic ecosystems.
 
 [HyperCoast Lab](https://bingqingliu.com/) · Florida State University
 
